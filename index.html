@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Usage Statistics Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>📊 Application Usage Tracker</h1>
+
+  <div class="stats">
+    <div class="card">
+      <h2>Page Visits</h2>
+      <p id="visits">0</p>
+    </div>
+
+    <div class="card">
+      <h2>Button Clicks</h2>
+      <p id="clicks">0</p>
+    </div>
+
+    <div class="card">
+      <h2>Session Time</h2>
+      <p id="time">0s</p>
+    </div>
+  </div>
+
+  <button id="actionBtn">Click Me</button>
+  <button class="reset" onclick="resetStats()">Reset Stats</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
